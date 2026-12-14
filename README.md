@@ -1,7 +1,5 @@
-# KB19019_Spreadsheet_Japanese
-
-Spreadsheet – 日本語で表示したい
+# Spreadsheet – 選択したセルの値を取得したい
 
 ## License
 
-このリポジトリは MIT License で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
