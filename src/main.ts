@@ -22,7 +22,7 @@ Localization.register("excel", new ExcelLocaleJa());
 
 const spreadsheet = document.getElementById(
   "spreadsheet",
-) as unknown as IgcSpreadsheetComponent;
+) as IgcSpreadsheetComponent;
 const output = document.getElementById("selection-output") as HTMLPreElement;
 
 // ダミーデータ(1行目はヘッダー)
