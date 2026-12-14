@@ -38,11 +38,9 @@ data.forEach((row, r) =>
   row.forEach((v, c) => initialWs.rows(r).setCellValue(c, v)),
 );
 
-// 列・行・全体選択で固まらないよう、読み取るセル数に上限を設ける
 const MAX_CELLS = 2000;
 
 const showSelection = () => {
-  // シートが切り替わる場合があるため、毎回アクティブなワークシートを取得する
   const ws = spreadsheet.activeWorksheet;
   const blocks = [];
   const ranges = spreadsheet.activeSelection.cellRanges;
@@ -53,7 +51,6 @@ const showSelection = () => {
       r.lastRow - r.firstRow + 1,
       Math.max(1, Math.floor(MAX_CELLS / cols)),
     );
-    // 行ごとに1行で表示する
     const lines = [];
     for (let row = r.firstRow; row < r.firstRow + rows; row++) {
       const values = [];
