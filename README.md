@@ -1,4 +1,4 @@
-# Spreadsheet – 選択したセルの値を取得したい
+# IgcSpreadsheet – 選択したセルの値を取得したい
 
 ## License
 
