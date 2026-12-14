@@ -33,13 +33,17 @@ const data = [
   [1003, "キーボード", "周辺機器", 4800, 7],
   [1004, "モニター", "ディスプレイ", 32000, 10],
 ];
-const ws = spreadsheet.activeWorksheet;
-data.forEach((row, r) => row.forEach((v, c) => ws.rows(r).setCellValue(c, v)));
+const initialWs = spreadsheet.activeWorksheet;
+data.forEach((row, r) =>
+  row.forEach((v, c) => initialWs.rows(r).setCellValue(c, v)),
+);
 
 // 列・行・全体選択で固まらないよう、読み取るセル数に上限を設ける
 const MAX_CELLS = 2000;
 
 const showSelection = () => {
+  // シートが切り替わる場合があるため、毎回アクティブなワークシートを取得する
+  const ws = spreadsheet.activeWorksheet;
   const blocks = [];
   const ranges = spreadsheet.activeSelection.cellRanges;
   for (let i = 0; i < ranges.count; i++) {
