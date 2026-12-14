@@ -10,7 +10,6 @@
     <div
       style="
         max-width: 600px;
-        height: 400px;
         padding: 24px;
         margin: auto;
         display: flex;
@@ -18,8 +17,17 @@
         gap: 24px;
       "
     >
-      <igc-spreadsheet id="spreadsheet" width="600px" height="400px">
+      <igc-spreadsheet
+        id="spreadsheet"
+        width="600px"
+        height="400px"
+        style="flex-shrink: 0"
+      >
       </igc-spreadsheet>
+      <pre
+        id="selection-output"
+        style="margin: 0; max-height: 300px; overflow: auto"
+      >セルを選択すると値が表示されます</pre>
     </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
